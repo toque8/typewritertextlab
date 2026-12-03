@@ -1,0 +1,30 @@
+{
+  "id": "/typewriter-text-lab",
+  "name": "Typewriter Text Lab",
+  "short_name": "Typewriter Lab",
+  "description": "Лаборатория анализа текста: проза, поэзия, журналистика, копирайтинг",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#141210",
+  "theme_color": "#141210",
+  "categories": ["productivity", "utilities", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Море", "short_name": "Море", "description": "Открыть лабораторию с шумом моря", "url": "./index.html?action=sea" },
+    { "name": "Дождь", "short_name": "Дождь", "description": "Открыть лабораторию с дождём", "url": "./index.html?action=rain" },
+    { "name": "Ветер", "short_name": "Ветер", "description": "Открыть лабораторию с ветром", "url": "./index.html?action=wind" },
+    { "name": "Секреты", "short_name": "Секреты", "description": "Открыть панель секретов", "url": "./index.html?action=secrets" }
+  ]
+}
