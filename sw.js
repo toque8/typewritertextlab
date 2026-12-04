@@ -1,4 +1,4 @@
-var VERSION='ttl-pwa-1.0.1';
+var VERSION='ttl-pwa-1.0.0';
 var SHELL=VERSION+'-shell';
 var ASSETS=VERSION+'-assets';
 var DEV=/^(localhost|127\.0\.0\.1|\[::1\])$/.test(self.location.hostname);
