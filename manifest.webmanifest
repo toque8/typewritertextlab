@@ -2,7 +2,7 @@
   "id": "/typewriter-text-lab",
   "name": "Typewriter Text Lab",
   "short_name": "Typewriter Text Lab",
-  "description": "Лаборатория анализа текста: проза, поэзия, журналистика, копирайтинг. Полностью офлайн.",
+  "description": "Лаборатория анализа текста: проза, поэзия, журналистика, копирайтинг",
   "lang": "ru",
   "dir": "ltr",
   "start_url": "./index.html",
