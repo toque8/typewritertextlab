@@ -1,8 +1,8 @@
 {
   "id": "/typewriter-text-lab",
   "name": "Typewriter Text Lab",
-  "short_name": "Typewriter Lab",
-  "description": "Лаборатория анализа текста: проза, поэзия, журналистика, копирайтинг",
+  "short_name": "Typewriter Text Lab",
+  "description": "Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ Р°РЅР°Р»РёР·Р° С‚РµРєСЃС‚Р°: РїСЂРѕР·Р°, РїРѕСЌР·РёСЏ, Р¶СѓСЂРЅР°Р»РёСЃС‚РёРєР°, РєРѕРїРёСЂР°Р№С‚РёРЅРі. РџРѕР»РЅРѕСЃС‚СЊСЋ РѕС„Р»Р°Р№РЅ.",
   "lang": "ru",
   "dir": "ltr",
   "start_url": "./index.html",
@@ -22,9 +22,9 @@
     { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
   ],
   "shortcuts": [
-    { "name": "Море", "short_name": "Море", "description": "Открыть лабораторию с шумом моря", "url": "./index.html?action=sea" },
-    { "name": "Дождь", "short_name": "Дождь", "description": "Открыть лабораторию с дождём", "url": "./index.html?action=rain" },
-    { "name": "Ветер", "short_name": "Ветер", "description": "Открыть лабораторию с ветром", "url": "./index.html?action=wind" },
-    { "name": "Секреты", "short_name": "Секреты", "description": "Открыть панель секретов", "url": "./index.html?action=secrets" }
+    { "name": "РњРѕСЂРµ", "short_name": "РњРѕСЂРµ", "description": "РћС‚РєСЂС‹С‚СЊ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ СЃ С€СѓРјРѕРј РјРѕСЂСЏ", "url": "./index.html?action=sea" },
+    { "name": "Р”РѕР¶РґСЊ", "short_name": "Р”РѕР¶РґСЊ", "description": "РћС‚РєСЂС‹С‚СЊ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ СЃ РґРѕР¶РґС‘Рј", "url": "./index.html?action=rain" },
+    { "name": "Р’РµС‚РµСЂ", "short_name": "Р’РµС‚РµСЂ", "description": "РћС‚РєСЂС‹С‚СЊ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ СЃ РІРµС‚СЂРѕРј", "url": "./index.html?action=wind" },
+    { "name": "РЎРµРєСЂРµС‚С‹", "short_name": "РЎРµРєСЂРµС‚С‹", "description": "РћС‚РєСЂС‹С‚СЊ РїР°РЅРµР»СЊ СЃРµРєСЂРµС‚РѕРІ", "url": "./index.html?action=secrets" }
   ]
 }
